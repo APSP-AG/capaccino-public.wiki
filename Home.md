@@ -73,7 +73,6 @@ Upon booting, the device tries to establish a connection as a client to the stor
 - **IP Address (AP): ** ``192.168.4.1``
 
 > [!NOTE]
->
 > **Performance Consideration:** AP Mode connections might experience slight delays as some operating systems check for internet availability and time out when they don't find any.
 
 ---
@@ -98,7 +97,6 @@ You have three ways to access the Capaccino dashboard in a web browser after con
    *(The local IP address will be displayed when you are in AP Mode)*
 
 > [!WARNING]
->
 > **Logs are Context-Sensitive:** Logs are only persistent when accessed via the same URL. Switching between URLs may result in a loss of log data.
 
 
