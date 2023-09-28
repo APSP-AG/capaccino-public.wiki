@@ -55,6 +55,9 @@ Capaccino offers flexible connection options, operating either in **Access Point
 
 Upon booting, the device tries to establish a connection as a client to the stored WiFi network. It will make several attempts to connect. If these attempts are unsuccessful, the device automatically falls back to AP Mode to allow direct connections.
 
+> [!NOTE]  
+> Highlights information that users should take into account, even when skimming.
+
 ---
 
 ### Access Point (AP) Mode
@@ -75,8 +78,7 @@ Upon booting, the device tries to establish a connection as a client to the stor
 > [!NOTE]
 > **Performance Consideration:** AP Mode connections might experience slight delays as some operating systems check for internet availability and time out when they don't find any.
 
-> [!NOTE]  
-> Highlights information that users should take into account, even when skimming.
+
 
 ---
 
