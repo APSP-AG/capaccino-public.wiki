@@ -75,6 +75,9 @@ Upon booting, the device tries to establish a connection as a client to the stor
 > [!NOTE]
 > **Performance Consideration:** AP Mode connections might experience slight delays as some operating systems check for internet availability and time out when they don't find any.
 
+> [!NOTE]  
+> Highlights information that users should take into account, even when skimming.
+
 ---
 
 ### Client Mode
